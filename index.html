@@ -97,8 +97,8 @@ footer{margin-top:auto;padding-top:22px;font-size:13px;line-height:1.45;color:#f
 <script>
 /* Hold the jump to Telegram briefly so the pixel can finish sending the click */
 document.querySelector('.join').addEventListener('click', function (e) {
-  /* Sent from here, so do not also add a Subscribe rule in Meta (it would count twice) */
-  if (window.fbq) fbq('track', 'Subscribe');
+  /* Subscribe is sent by the Meta rule on the text "Join Telegram Channel".
+     Do not also track it here (it would count twice), and keep the button text the same. */
   if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
   e.preventDefault();
   var link = this;
